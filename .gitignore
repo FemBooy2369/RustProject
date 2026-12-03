@@ -1,0 +1,28 @@
+# Артефакты сборки Rust (во всех подпапках)
+**/target/
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Локальные секреты и окружение
+.env
+.env.*
+!.env.example
+
+# Данные сервера (база пользователей, чаты и загруженные медиа)
+zema_server/data/
+data/
+
+# Кэш и сохранённые медиафайлы клиента
+zema_client/media_cache/
+zema_client/downloads/
+media_cache/
+downloads/
+
+# Служебные файлы ОС и IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
